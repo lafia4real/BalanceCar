@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "limits": "c",
+        "memory": "c",
+        "atomic": "c",
+        "compare": "c",
+        "cstddef": "c",
+        "type_traits": "c",
+        "xmemory": "c",
+        "xstring": "c",
+        "xutility": "c",
+        "motor.h": "c",
+        "led.h": "c",
+        "xtr1common": "c",
+        "sys.h": "c",
+        "stm32f10x.h": "c",
+        "pid.h": "c"
+    }
+}
